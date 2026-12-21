@@ -27,7 +27,7 @@
   "devDependencies": {
     "@stencil-community/eslint-plugin": "0.8.0",
     "@stencil/core": "4.45.6",
-    "@stencil/sass": "3.3.3",
+    "@stencil/sass": "3.3.4",
     "@types/jest": "29.5.14",
     "@types/vimeo__player": "2.18.3",
     "@typescript-eslint/eslint-plugin": "5.62.0",
